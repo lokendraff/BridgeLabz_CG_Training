@@ -13,7 +13,7 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 | Folder | Topic / Focus | Status |
 | :--- | :--- | :---: |
 | `VirtualTraining_L1` | Core Java Fundamentals, Control Flow & Logic Building | ✅ Completed |
-| `VirtualTraining_L2` | Conditional Screening, Math Logic & Multi-Rule Billing | ✅ Completed |
+| `VirtualTraining_L2` | Conditional Screening, Math Logic, Geometry & State Selection | ✅ Completed |
 
 ---
 
@@ -25,10 +25,12 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 3. **Next-Day Date Rollover Calculator** — Manual calendar logic handling 30/31-day months, leap years, and year rollover.
 4. **Clock Angle Calculator** — Finding the smaller angle between hour and minute hands for any given time.
 
-### 🔹 `VirtualTraining_L2` — Conditional Screening & Multi-Rule Logic
+### 🔹 `VirtualTraining_L2` — Conditional Screening, Geometry & Multi-Rule Logic
 5. **Three-Factor Loan Approval Risk Tier Screener** — Priority-based loan classification (Prime, Standard, Manual Review, Rejected) using credit score, income, and debt ratio.
 6. **Quadratic Equation Roots Finder** — Computing the discriminant to classify root nature and calculate exact real roots.
 7. **Hotel Room Tariff Calculator** — Multi-night billing engine factoring in room tier, peak-season uplift, weekend surcharge, and breakfast add-on.
+8. **Warehouse Four-Corner Overlap Rectangle Checker** — Detecting overlap between two axis-aligned rectangular zones and computing the common overlap area.
+9. **Smart Thermostat Seasonal Energy Mode Selector** — Selecting cooling/heating operating modes based on season (`S`/`W`) and indoor temperature thresholds.
 
 ---
 
