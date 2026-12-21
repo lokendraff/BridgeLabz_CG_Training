@@ -14,6 +14,7 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 | :--- | :--- | :---: |
 | `VirtualTraining_L1` | Core Java Fundamentals, Control Flow & Logic Building | ✅ Completed |
 | `VirtualTraining_L2` | Conditional Screening, Math Logic, Geometry & State Selection | ✅ Completed |
+| `VirtualTraining_L3` | Bitwise Flags, Multi-Condition Grading & Tiered Billing | ✅ Completed |
 
 ---
 
@@ -31,6 +32,11 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 7. **Hotel Room Tariff Calculator** — Multi-night billing engine factoring in room tier, peak-season uplift, weekend surcharge, and breakfast add-on.
 8. **Warehouse Four-Corner Overlap Rectangle Checker** — Detecting overlap between two axis-aligned rectangular zones and computing the common overlap area.
 9. **Smart Thermostat Seasonal Energy Mode Selector** — Selecting cooling/heating operating modes based on season (`S`/`W`) and indoor temperature thresholds.
+
+### 🔹 `VirtualTraining_L3` — Bitwise Flags, Grading & Tiered Billing
+10. **Combined Access Rights Checker** — Decoding numeric permission bitmasks (`1=View`, `2=Edit`, `4=Delete`) using bitwise AND operations.
+11. **University Ending Score & Honors Standing Converter** — Calculating percentage, 10-point score, and academic standing with subject-level pass and distinction floors.
+12. **Water Supply Meter Tiered Commercial Bill** — Progressive slab billing engine with low-usage conservation rebate and high-usage water-stress levy.
 
 ---
 
