@@ -15,6 +15,7 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 | `VirtualTraining_L1` | Core Java Fundamentals, Control Flow & Logic Building | ✅ Completed |
 | `VirtualTraining_L2` | Conditional Screening, Math Logic, Geometry & State Selection | ✅ Completed |
 | `VirtualTraining_L3` | Bitwise Flags, Grading, Tiered Billing, Greedy & Time Logic | ✅ Completed |
+| `VirtualTraining_L4` | 2D Arrays & Matrix Algorithms | ✅ Completed |
 
 ---
 
@@ -40,6 +41,11 @@ This repository tracks my daily assignments, hands-on practice problems, and min
 13. **Exact Change Coin & Note Minimum Breakdown** — Calculating change owed and breaking it into the fewest Indian Rupee notes and coins (`₹500` down to `₹1`) using greedy division and remainder.
 14. **Train Arrival 24-Hour Time Addition With Day Wrap** — Adding travel duration in minutes to a 24-hour departure time to compute arrival `HH:MM` and day rollover (`+1 day`, etc.).
 15. **Parcel Delivery Priority Lane Score Assigner** — Summing conditional urgency points (fragile, perishable, express, distance over 200 km) to assign delivery tiers.
+
+### 🔹 `VirtualTraining_L4` — 2D Arrays & Matrix Algorithms
+1. **Spiral Clockwise 3x3 Warehouse Shelf Walk** — Traversing a 3x3 matrix in clockwise inward spiral order using shrinking boundary pointers (`top`, `bottom`, `left`, `right`).
+2. **Grid 90-Degree Clockwise Floor Plan Rotator** — Rotating a 3x3 square matrix 90 degrees clockwise in-place via diagonal transpose followed by row reversal.
+3. **Terrain Map Saddle-Point Lookout Spotter** — Identifying the saddle point (minimum in its row and maximum in its column) in a 3x3 elevation grid and reporting its 1-based position.
 
 ---
 
